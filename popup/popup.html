@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>NeuroShield</title>
+  <link rel="stylesheet" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="header">
+    <div class="brand">
+      <img src="../icons/safe.png" alt="NeuroShield" class="logo">
+      <h1>NeuroShield</h1>
+    </div>
+    <div class="status-badge active">
+      <span class="pulse-dot"></span> Active
+    </div>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-value" id="totalScans">0</div>
+      <div class="stat-label">Files Scanned</div>
+    </div>
+    <div class="stat-card danger">
+      <div class="stat-value" id="threatsBlocked">0</div>
+      <div class="stat-label">Threats Blocked</div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="section-header">
+      <h2>Recent Activity</h2>
+      <button id="clearHistory" class="icon-btn" title="Clear History">🗑️</button>
+    </div>
+
+    <div id="scanList" class="scan-list">
+      <!-- Scans populated by JS -->
+    </div>
+  </div>
+
+  <div class="footer">
+    <button id="openSettings" class="settings-btn">
+      <span>⚙️</span> Settings
+    </button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>

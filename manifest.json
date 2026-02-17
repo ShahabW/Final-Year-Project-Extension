@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "NeuroShield",
+  "version": "1.0.0",
+  "description": "AI-powered malware protection for your downloads",
+  "permissions": [
+    "downloads",
+    "downloads.open",
+    "downloads.ui",
+    "downloads.shelf",
+    "storage",
+    "notifications",
+    "alarms",
+    "tabs",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:5000/*",
+    "http://localhost:5000/*",
+    "file:///*",
+    "https://www.virustotal.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "options/options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

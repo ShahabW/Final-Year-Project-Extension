@@ -1,0 +1,235 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #0f172a;
+    /* Slate 900 */
+    color: #e2e8f0;
+    /* Slate 200 */
+    margin: 0;
+    padding: 40px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+    background: #1e293b;
+    /* Slate 800 */
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: 1px solid #334155;
+    height: fit-content;
+}
+
+header {
+    margin-bottom: 32px;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 24px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 32px;
+    height: 32px;
+    filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.3));
+}
+
+h1 {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+    background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+section {
+    margin-bottom: 32px;
+}
+
+section:last-of-type {
+    margin-bottom: 24px;
+}
+
+h2 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 20px;
+}
+
+.option-group {
+    margin-bottom: 24px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    color: #f1f5f9;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+    cursor: pointer;
+    background: #0f172a;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    transition: border-color 0.2s;
+}
+
+.checkbox-label:hover {
+    border-color: #475569;
+}
+
+.checkbox-label input {
+    margin-right: 12px;
+    width: 16px;
+    height: 16px;
+    accent-color: #38bdf8;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 10px 12px;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #f1f5f9;
+    transition: all 0.2s;
+    font-family: inherit;
+}
+
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%2394a3b8'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+}
+
+input:focus,
+select:focus {
+    border-color: #38bdf8;
+    ring: 2px solid rgba(56, 189, 248, 0.2);
+    outline: none;
+}
+
+.help-text {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 8px;
+}
+
+.input-with-button {
+    display: flex;
+    gap: 12px;
+}
+
+/* Buttons */
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s;
+    font-family: inherit;
+}
+
+.primary {
+    background: linear-gradient(135deg, #38bdf8 0%, #3b82f6 100%);
+    color: white;
+    width: 100%;
+    font-weight: 600;
+    padding: 12px;
+}
+
+.primary:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+.primary:active {
+    transform: translateY(0);
+}
+
+.secondary {
+    background: #334155;
+    color: #e2e8f0;
+    border: 1px solid transparent;
+}
+
+.secondary:hover {
+    background: #475569;
+}
+
+.danger-outline {
+    background: transparent;
+    color: #ef4444;
+    border: 1px solid #ef4444;
+}
+
+.danger-outline:hover {
+    background: rgba(239, 68, 68, 0.1);
+}
+
+.status-msg {
+    margin-top: 12px;
+    font-size: 13px;
+    min-height: 20px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.success {
+    background: rgba(34, 197, 94, 0.1);
+    color: #4ade80;
+    border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+.error {
+    background: rgba(248, 113, 113, 0.1);
+    color: #f87171;
+    border: 1px solid rgba(248, 113, 113, 0.2);
+}
+
+footer {
+    border-top: 1px solid #334155;
+    padding-top: 24px;
+    margin-top: 8px;
+}
+
+.button-row {
+    display: flex;
+    gap: 12px;
+}
+
+.button-row button {
+    flex: 1;
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>NeuroShield Settings</title>
+    <link rel="stylesheet" href="options.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="brand">
+                <img src="../icons/safe.png" class="logo" alt="Logo">
+                <h1>NeuroShield Settings</h1>
+            </div>
+        </header>
+
+        <section>
+            <h2>Scanning Options</h2>
+            <div class="option-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="autoScan">
+                    <span>Enable automatic scanning</span>
+                </label>
+            </div>
+
+            <div class="option-group">
+                <label for="threatThreshold">Threat Threshold</label>
+                <div class="select-wrapper">
+                    <select id="threatThreshold">
+                        <option value="0.07">Low (7%) - Recommended</option>
+                        <option value="0.20">Medium (20%)</option>
+                        <option value="0.35">High (35%)</option>
+                        <option value="0.50">Critical (50%)</option>
+                    </select>
+                </div>
+                <div class="help-text">Files with malware probability above this score will be blocked.</div>
+            </div>
+
+            <div class="option-group">
+                <label for="maxFileSize">Max File Size (MB)</label>
+                <input type="number" id="maxFileSize" min="1" max="500">
+            </div>
+        </section>
+
+        <section>
+            <h2>API Configuration</h2>
+            <div class="option-group">
+                <label for="apiEndpoint">API Endpoint</label>
+                <div class="input-with-button">
+                    <input type="text" id="apiEndpoint" placeholder="http://127.0.0.1:5000">
+                    <button id="testConnection" class="secondary">Test Connection</button>
+                </div>
+                <div id="connectionStatus" class="status-msg"></div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Actions</h2>
+            <div class="button-row">
+                <button id="clearHistory" class="danger-outline">Clear Scan History</button>
+                <button id="exportHistory" class="secondary">Export History (JSON)</button>
+            </div>
+        </section>
+
+        <footer>
+            <button id="saveSettings" class="primary">Save Settings</button>
+            <div id="saveStatus" class="status-msg"></div>
+        </footer>
+    </div>
+
+    <script type="module" src="options.js"></script>
+</body>
+
+</html>

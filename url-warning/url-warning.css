@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow-x: hidden;
+}
+
+.container {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    max-width: 500px;
+    width: 90%;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    margin: 20px;
+}
+
+.icon-container {
+    margin-bottom: 20px;
+}
+
+.threat-icon {
+    width: 80px;
+    height: 80px;
+}
+
+h1 {
+    color: #dc2626;
+    font-size: 28px;
+    margin: 0 0 24px 0;
+    font-weight: 600;
+}
+
+.url-info {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 24px;
+}
+
+.url {
+    font-size: 18px;
+    font-weight: 600;
+    color: #dc2626;
+    margin: 0;
+    word-break: break-all;
+}
+
+.button-container {
+    display: flex;
+    gap: 12px;
+    margin: 0;
+}
+
+.btn {
+    flex: 1;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-close {
+    background: #dc2626;
+    color: white;
+}
+
+.btn-close:hover {
+    background: #b91c1c;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+}
+
+.btn-continue {
+    background: #6b7280;
+    color: white;
+}
+
+.btn-continue:hover {
+    background: #4b5563;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(107, 114, 128, 0.3);
+}
